@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+
+.typewriter-container {
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.typewriter-text {
+    font-family: 'Benguiat', sans-serif;
+    font-size: 3em;
+    color: white;
+    overflow: hidden;
+    white-space: nowrap;
+    justify-content: center;
+    align-items: center;
+    animation: typing 4s steps(40, end) forwards, blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
